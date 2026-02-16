@@ -1,0 +1,155 @@
+
+    /* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Body */
+body {
+  background-color: #f2f2f2;
+}
+
+/* Header */
+header {
+  background-color: #0f172a;
+  color: white;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header div {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+/* Navigation */
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: white;
+  font-size: 16px;
+}
+
+nav ul li a:hover {
+  color: #38bdf8;
+}
+
+/* Hero Section */
+main section:first-child {
+  height: 320px;
+  background-image: url("https://images.unsplash.com/photo-1588072432836-e10032774350");
+  background-size: cover;
+  background-position: center;
+  color: white;
+  text-align: center;
+  padding-top: 100px;
+}
+
+main section:first-child div {
+  font-size: 36px;
+  font-weight: bold;
+}
+
+main section:first-child p {
+  font-size: 18px;
+  margin-top: 10px;
+}
+
+/* Normal Sections */
+main section {
+  padding: 40px 20px;
+  text-align: center;
+  background-color: white;
+  margin-bottom: 10px;
+}
+
+/* Section Titles */
+main section div {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+/* Full Width Images */
+main section img {
+  width: 100%;
+  max-height: 400px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+/* Section spacing */
+section {
+  padding: 20px;
+}
+
+/* Table basic layout */
+section table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #ffffff;
+  font-family: Arial, sans-serif;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Table heading */
+section th {
+  background-color: #2c3e50;
+  color: #ffffff;
+  padding: 12px;
+  text-align: left;
+  font-size: 16px;
+}
+
+/* Table data cells */
+section td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+  font-size: 15px;
+}
+
+/* Alternate row color */
+section tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+/* Hover effect */
+section tr:hover {
+  background-color: #ffeaa7;
+}
+
+/* Mobile responsive */
+@media (max-width: 600px) {
+  section table {
+    font-size: 14px;
+  }
+  section th,
+  section td {
+    padding: 8px;
+  }
+}
+
+/* Black border for table */
+section table,
+section th,
+section td {
+  border: 1px solid #000;
+}
+
+/* Footer */
+footer {
+  background-color: #0f172a;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
